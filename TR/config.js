@@ -42,7 +42,7 @@ var respecConfig = {
     },{
       name:     "Simon J D Cox",
       orcid:    "0000-0002-3884-3420",
-      company:  "Invited Expert",
+      company:  "Open Geospatial Consortium",
       url:      "https://orcid.org/0000-0002-3884-3420",
       note:     "Previously at CSIRO",
       w3cid: 1796
@@ -54,6 +54,11 @@ var respecConfig = {
       companyURL: "https://stfc.ukri.org/",
       note: "Previously at the University of Oxford",
       w3cid: 61587
+    },{
+      name: 	"Jakub Klímek",
+      orcid:      "0000-0001-7234-3051",
+      company:	"Invited Expert"
+ //     ,w3cid: xxxxx
     },{
       name:       "Andrea Perego",
       orcid:      "0000-0001-9300-2694",
