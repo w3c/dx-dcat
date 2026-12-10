@@ -784,6 +784,12 @@ ex:table-service-005
           <p>Finally, <code>dcat:Catalog</code> was made a subclass of <code>dcat:Dataset</code>, and provision for catalogs to be composed of other catalogs is also enabled.</p>
           <p>See Issue <a href="https://github.com/w3c/dxwg/issues/116">#116</a> and Issue <a href="https://github.com/w3c/dxwg/issues/172">#172</a>.</p>
         </aside>
+        <aside class="note" id="note-catalog-subclass-of-dataset">
+        <p>
+            Modeling <code>dcat:Catalog</code> as a subclass of <code>dcat:Dataset</code> can create practical difficulties when defining SHACL shapes in DCAT profiles (see <a href="https://github.com/w3c/dx-dcat/issues/136">issue #136</a>). Implementer feedback has also highlighted difficulties in interpreting this hierarchy (see <a href="https://github.com/w3c/dx-dcat/issues/9">issues #9</a> and <a href="https://github.com/w3c/dx-dcat/issues/327">issue #327</a>). Because resolving this may require normative changes beyond the scope of an editorial amendment, the Working Group plans to address these issues in the next round of standardization.
+        </p>
+     </aside>
+
 <!--
         <p>The following properties are specific to this class:
             <a href="#Property:catalog_catalog_record">catalog record</a>,
