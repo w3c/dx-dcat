@@ -44,8 +44,8 @@ var respecConfig = {
     },{
       name: 	"Jakub Klímek",
       orcid:      "0000-0001-7234-3051",
-      company:	"Invited Expert"
- //     ,w3cid: xxxxx
+      company:	"Invited Expert",
+ 	  w3cid: 122648
     }],
     formerEditors: [{
       name: 	"David Browning",
