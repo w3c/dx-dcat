@@ -35,17 +35,24 @@ var respecConfig = {
       companyURL: "https://www.cnr.it/",
       w3cid: 72458
     },{
-      name: 	"David Browning",
-      company:	"Invited Expert",
-      note: 	"Previously at Refinitiv.com",
-      w3cid: 98704
-    },{
       name:     "Simon J D Cox",
       orcid:    "0000-0002-3884-3420",
-      company:  "Invited Expert",
+      company:  "Open Geospatial Consortium",
       url:      "https://orcid.org/0000-0002-3884-3420",
       note:     "Previously at CSIRO",
       w3cid: 1796
+    },{
+      name: 	"Jakub Klímek",
+      orcid:      "0000-0001-7234-3051",
+      company:	"Invited Expert",
+ 	  w3cid: 122648
+    }],
+    formerEditors: [{
+      name: 	"David Browning",
+      company:	"Invited Expert",
+      note: 	"Previously at Refinitiv.com",
+     retiredDate: "2024-08-22",
+      w3cid: 98704
     },{
       name:       "Alejandra Gonzalez Beltran",
       orcid:      "0000-0003-3499-8262",
@@ -53,31 +60,36 @@ var respecConfig = {
       url: "https://www.scd.stfc.ac.uk/Pages/Alejandra-Gonzalez-Beltran.aspx",
       companyURL: "https://stfc.ukri.org/",
       note: "Previously at the University of Oxford",
+      retiredDate: "2024-08-22",
       w3cid: 61587
+    },{
+      name: "Fadi Maali",
+      company: "DERI",
+      retiredDate: "2014-01-16",
+      companyURL: "https://en.wikipedia.org/wiki/Digital_Enterprise_Research_Institute"
+    }, {
+      name: "John Erickson",
+      company: "Tetherless World Constellation (RPI)",
+      retiredDate: "2014-01-16",
+      companyURL: "http://tw.rpi.edu/"
     },{
       name:       "Andrea Perego",
       orcid:      "0000-0001-9300-2694",
       company:    "Invited Expert",
+      retiredDate: "2024-08-22",
       w3cid: 40317
     },{
       name: "Peter Winstanley",
       company: "Invited Expert",
 //      companyURL: "https://www.gov.scot/",
+        retiredDate: "2024-08-22",
       w3cid: 64374
-    }],
-    formerEditors: [{
-      name: "Fadi Maali",
-      company: "DERI",
-      companyURL: "https://en.wikipedia.org/wiki/Digital_Enterprise_Research_Institute"
-    }, {
-      name: "John Erickson",
-      company: "Tetherless World Constellation (RPI)",
-      companyURL: "http://tw.rpi.edu/"
     }],    
     otherLinks: [{
-        key: "Contributors",
+        key: "Former Contributors",
         data: [{
             value: "Makx Dekkers",
+            retiredDate: "2024-08-22",
             href: "https://github.com/makxdekkers"
         }]
       },
